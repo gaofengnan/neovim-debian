@@ -40,8 +40,8 @@ override_dh_auto_install:
 		debian/neovim-runtime/usr/share/nvim/runtime
 	install -D -m 0644 $(SRCDIR)/share/man/man1/nvim.1 \
 		debian/neovim-runtime/usr/share/man/man1/nvim.1
-	install -D -m 0644 $(SRCDIR)/share/applications/nvim.desktop \
-		debian/neovim-runtime/usr/share/applications/nvim.desktop
+	install -D -m 0644 $(SRCDIR)/share/applications/org.neovim.nvim.desktop \
+		debian/neovim-runtime/usr/share/applications/org.neovim.nvim.desktop
 	mkdir -p debian/neovim-runtime/usr/share/icons
 	cp -a $(SRCDIR)/share/icons/. \
 		debian/neovim-runtime/usr/share/icons/
